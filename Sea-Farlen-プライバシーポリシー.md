@@ -15,3 +15,6 @@ https://policies.google.com/technologies/partner-sites
 
 #### Google プライバシーポリシー
 https://policies.google.com/privacy?hl=ja
+
+2024年1月25日 施行
+以上
